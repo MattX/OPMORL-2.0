@@ -68,6 +68,7 @@ int use_object(Object *object)
     }
     IF_HAS(object, MT_US_ENLIGHTEN)
         pline("You feel very knowledgeable.");
+        // TODO implement
     }
 
     if (found_mixin) {
